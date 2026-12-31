@@ -73,11 +73,11 @@
 :do {add address=16.2.142.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=23.247.128.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=23.247.130.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=27.0.80.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=27.0.128.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=27.0.130.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=27.0.164.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=27.0.204.0/22 list=cn_ip_cidr} on-error={}
-:do {add address=27.0.208.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=27.8.0.0/13 list=cn_ip_cidr} on-error={}
 :do {add address=27.16.0.0/12 list=cn_ip_cidr} on-error={}
 :do {add address=27.36.0.0/14 list=cn_ip_cidr} on-error={}
@@ -271,7 +271,8 @@
 :do {add address=43.241.16.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=43.241.48.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=43.241.76.0/22 list=cn_ip_cidr} on-error={}
-:do {add address=43.241.180.0/22 list=cn_ip_cidr} on-error={}
+:do {add address=43.241.168.0/21 list=cn_ip_cidr} on-error={}
+:do {add address=43.241.176.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=43.241.208.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=43.241.224.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=43.241.240.0/22 list=cn_ip_cidr} on-error={}
@@ -358,6 +359,8 @@
 :do {add address=43.255.184.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=43.255.200.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=43.255.224.0/22 list=cn_ip_cidr} on-error={}
+:do {add address=43.255.229.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=43.255.230.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=45.12.88.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=45.12.90.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=45.40.192.0/18 list=cn_ip_cidr} on-error={}
@@ -462,6 +465,7 @@
 :do {add address=49.112.0.0/13 list=cn_ip_cidr} on-error={}
 :do {add address=49.120.0.0/14 list=cn_ip_cidr} on-error={}
 :do {add address=49.140.0.0/15 list=cn_ip_cidr} on-error={}
+:do {add address=49.155.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=49.208.0.0/14 list=cn_ip_cidr} on-error={}
 :do {add address=49.221.26.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=49.221.64.0/19 list=cn_ip_cidr} on-error={}
@@ -669,8 +673,7 @@
 :do {add address=101.36.64.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=101.36.128.0/17 list=cn_ip_cidr} on-error={}
 :do {add address=101.37.0.0/16 list=cn_ip_cidr} on-error={}
-:do {add address=101.39.0.0/16 list=cn_ip_cidr} on-error={}
-:do {add address=101.40.0.0/16 list=cn_ip_cidr} on-error={}
+:do {add address=101.39.224.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=101.42.0.0/15 list=cn_ip_cidr} on-error={}
 :do {add address=101.49.148.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=101.49.206.0/23 list=cn_ip_cidr} on-error={}
@@ -767,6 +770,7 @@
 :do {add address=101.254.64.0/18 list=cn_ip_cidr} on-error={}
 :do {add address=101.254.128.0/17 list=cn_ip_cidr} on-error={}
 :do {add address=102.141.200.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=102.220.89.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=102.220.90.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.1.8.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.1.20.0/22 list=cn_ip_cidr} on-error={}
@@ -840,7 +844,6 @@
 :do {add address=103.30.151.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.31.200.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.35.104.0/22 list=cn_ip_cidr} on-error={}
-:do {add address=103.35.254.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.36.36.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.36.63.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.36.96.0/22 list=cn_ip_cidr} on-error={}
@@ -913,7 +916,6 @@
 :do {add address=103.52.176.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.52.196.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.53.124.0/22 list=cn_ip_cidr} on-error={}
-:do {add address=103.53.208.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.53.211.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.55.172.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.55.228.0/22 list=cn_ip_cidr} on-error={}
@@ -1157,6 +1159,7 @@
 :do {add address=103.196.64.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=103.196.88.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=103.197.228.0/22 list=cn_ip_cidr} on-error={}
+:do {add address=103.198.60.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=103.198.124.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.200.136.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=103.200.144.0/21 list=cn_ip_cidr} on-error={}
@@ -1185,7 +1188,6 @@
 :do {add address=103.205.252.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.207.228.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.208.12.0/22 list=cn_ip_cidr} on-error={}
-:do {add address=103.208.48.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.209.112.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.209.136.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.210.170.0/23 list=cn_ip_cidr} on-error={}
@@ -1306,6 +1308,7 @@
 :do {add address=103.239.152.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.239.184.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.239.192.0/22 list=cn_ip_cidr} on-error={}
+:do {add address=103.239.204.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=103.239.244.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.240.16.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=103.240.36.0/22 list=cn_ip_cidr} on-error={}
@@ -1483,7 +1486,7 @@
 :do {add address=110.176.0.0/12 list=cn_ip_cidr} on-error={}
 :do {add address=110.199.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=110.203.0.0/23 list=cn_ip_cidr} on-error={}
-:do {add address=110.211.0.0/23 list=cn_ip_cidr} on-error={}
+:do {add address=110.211.0.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=110.218.0.0/15 list=cn_ip_cidr} on-error={}
 :do {add address=110.228.0.0/14 list=cn_ip_cidr} on-error={}
 :do {add address=110.236.0.0/15 list=cn_ip_cidr} on-error={}
@@ -2497,6 +2500,11 @@
 :do {add address=132.237.134.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=133.226.32.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=134.175.0.0/16 list=cn_ip_cidr} on-error={}
+:do {add address=138.113.30.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=138.113.59.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=138.113.94.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=138.113.96.0/22 list=cn_ip_cidr} on-error={}
+:do {add address=138.113.127.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=138.252.72.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=139.9.0.0/18 list=cn_ip_cidr} on-error={}
 :do {add address=139.9.64.0/19 list=cn_ip_cidr} on-error={}
@@ -2526,7 +2534,6 @@
 :do {add address=139.186.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=139.189.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=139.196.0.0/16 list=cn_ip_cidr} on-error={}
-:do {add address=139.198.255.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=139.199.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=139.200.0.0/13 list=cn_ip_cidr} on-error={}
 :do {add address=139.208.0.0/13 list=cn_ip_cidr} on-error={}
@@ -2645,6 +2652,7 @@
 :do {add address=157.122.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=157.148.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=157.156.0.0/16 list=cn_ip_cidr} on-error={}
+:do {add address=157.185.138.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=157.255.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=158.26.192.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=158.26.194.0/24 list=cn_ip_cidr} on-error={}
@@ -2663,6 +2671,7 @@
 :do {add address=160.202.152.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=160.202.212.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=160.202.224.0/19 list=cn_ip_cidr} on-error={}
+:do {add address=160.222.168.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=160.250.14.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=160.250.84.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=160.250.102.0/23 list=cn_ip_cidr} on-error={}
@@ -2803,11 +2812,7 @@
 :do {add address=182.48.112.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=182.50.8.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=182.50.112.0/20 list=cn_ip_cidr} on-error={}
-:do {add address=182.51.114.0/23 list=cn_ip_cidr} on-error={}
-:do {add address=182.51.116.0/23 list=cn_ip_cidr} on-error={}
-:do {add address=182.51.118.0/24 list=cn_ip_cidr} on-error={}
-:do {add address=182.51.122.0/23 list=cn_ip_cidr} on-error={}
-:do {add address=182.51.124.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=182.51.0.0/16 list=cn_ip_cidr} on-error={}
 :do {add address=182.54.0.0/17 list=cn_ip_cidr} on-error={}
 :do {add address=182.61.0.0/18 list=cn_ip_cidr} on-error={}
 :do {add address=182.61.128.0/19 list=cn_ip_cidr} on-error={}
@@ -2903,6 +2908,7 @@
 :do {add address=202.62.112.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=202.63.160.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=202.65.96.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=202.68.96.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=202.69.4.0/23 list=cn_ip_cidr} on-error={}
 :do {add address=202.69.16.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=202.72.112.0/20 list=cn_ip_cidr} on-error={}
@@ -3258,6 +3264,7 @@
 :do {add address=203.223.17.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=203.223.19.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=203.223.20.0/24 list=cn_ip_cidr} on-error={}
+:do {add address=204.10.96.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=204.77.130.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=205.198.19.0/24 list=cn_ip_cidr} on-error={}
 :do {add address=210.2.0.0/23 list=cn_ip_cidr} on-error={}
@@ -3347,10 +3354,7 @@
 :do {add address=211.90.192.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=211.90.216.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=211.90.224.0/19 list=cn_ip_cidr} on-error={}
-:do {add address=211.91.0.0/18 list=cn_ip_cidr} on-error={}
-:do {add address=211.91.64.0/19 list=cn_ip_cidr} on-error={}
-:do {add address=211.91.96.0/20 list=cn_ip_cidr} on-error={}
-:do {add address=211.91.120.0/21 list=cn_ip_cidr} on-error={}
+:do {add address=211.91.0.0/17 list=cn_ip_cidr} on-error={}
 :do {add address=211.91.128.0/18 list=cn_ip_cidr} on-error={}
 :do {add address=211.91.216.0/21 list=cn_ip_cidr} on-error={}
 :do {add address=211.91.224.0/19 list=cn_ip_cidr} on-error={}
@@ -3452,7 +3456,6 @@
 :do {add address=211.155.16.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=211.155.32.0/19 list=cn_ip_cidr} on-error={}
 :do {add address=211.155.80.0/20 list=cn_ip_cidr} on-error={}
-:do {add address=211.155.128.0/19 list=cn_ip_cidr} on-error={}
 :do {add address=211.155.160.0/20 list=cn_ip_cidr} on-error={}
 :do {add address=211.155.176.0/22 list=cn_ip_cidr} on-error={}
 :do {add address=211.155.184.0/21 list=cn_ip_cidr} on-error={}
@@ -3900,7 +3903,7 @@
 :do {add address=2400:73e0::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2400:75aa::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2400:79c0:1600::/48 list=cn_ip_cidr} on-error={}
-:do {add address=2400:79c0:1604::/48 list=cn_ip_cidr} on-error={}
+:do {add address=2400:79c0:1604::/47 list=cn_ip_cidr} on-error={}
 :do {add address=2400:7fc0::/40 list=cn_ip_cidr} on-error={}
 :do {add address=2400:7fc0:220::/44 list=cn_ip_cidr} on-error={}
 :do {add address=2400:7fc0:240::/44 list=cn_ip_cidr} on-error={}
@@ -3981,7 +3984,6 @@
 :do {add address=2400:fe00::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2401:800::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2401:1160::/32 list=cn_ip_cidr} on-error={}
-:do {add address=2401:1200::/48 list=cn_ip_cidr} on-error={}
 :do {add address=2401:1320::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2401:18ef:1000::/44 list=cn_ip_cidr} on-error={}
 :do {add address=2401:1d40::/32 list=cn_ip_cidr} on-error={}
@@ -4141,7 +4143,6 @@
 :do {add address=2403:6a00::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2403:7580::/44 list=cn_ip_cidr} on-error={}
 :do {add address=2403:7580:10::/46 list=cn_ip_cidr} on-error={}
-:do {add address=2403:8080:101::/48 list=cn_ip_cidr} on-error={}
 :do {add address=2403:8c00::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2403:9b00:2000::/48 list=cn_ip_cidr} on-error={}
 :do {add address=2403:9b00:2400::/48 list=cn_ip_cidr} on-error={}
@@ -4426,7 +4427,6 @@
 :do {add address=2408:832a::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2408:832e::/31 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8330::/30 list=cn_ip_cidr} on-error={}
-:do {add address=2408:8338::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8340::/32 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8344::/30 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8348::/30 list=cn_ip_cidr} on-error={}
@@ -4595,6 +4595,7 @@
 :do {add address=2408:840d:400::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:440::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:600::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:640::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:f00::/42 list=cn_ip_cidr} on-error={}
@@ -4602,6 +4603,7 @@
 :do {add address=2408:840d:1100::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:1140::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:1300::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:1340::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:1a00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:1a40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:1c00::/42 list=cn_ip_cidr} on-error={}
@@ -4609,6 +4611,7 @@
 :do {add address=2408:840d:1e00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:1e40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:2000::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:2040::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:2700::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:2740::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:2900::/42 list=cn_ip_cidr} on-error={}
@@ -4616,6 +4619,7 @@
 :do {add address=2408:840d:2b00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:2b40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:2d00::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:2d40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:3400::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:3440::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:3600::/42 list=cn_ip_cidr} on-error={}
@@ -4623,6 +4627,7 @@
 :do {add address=2408:840d:3800::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:3840::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:3a00::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:3a40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:4e00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:4e40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5000::/42 list=cn_ip_cidr} on-error={}
@@ -4630,6 +4635,7 @@
 :do {add address=2408:840d:5200::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5240::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5400::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:5440::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5b00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5b40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5d00::/42 list=cn_ip_cidr} on-error={}
@@ -4637,6 +4643,7 @@
 :do {add address=2408:840d:5f00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:5f40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:6100::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:6140::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:6800::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:6840::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:6a00::/42 list=cn_ip_cidr} on-error={}
@@ -4644,6 +4651,7 @@
 :do {add address=2408:840d:6c00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:6c40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:6e00::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:6e40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:7500::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:7540::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:7700::/42 list=cn_ip_cidr} on-error={}
@@ -4651,6 +4659,7 @@
 :do {add address=2408:840d:7900::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:7940::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:7b00::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:7b40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8200::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8240::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8400::/42 list=cn_ip_cidr} on-error={}
@@ -4658,6 +4667,7 @@
 :do {add address=2408:840d:8600::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8640::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8800::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:8840::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8f00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:8f40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:9100::/42 list=cn_ip_cidr} on-error={}
@@ -4665,6 +4675,7 @@
 :do {add address=2408:840d:9300::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:9340::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:9500::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:9540::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:9c00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:9c40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:9e00::/42 list=cn_ip_cidr} on-error={}
@@ -4672,6 +4683,7 @@
 :do {add address=2408:840d:a000::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:a040::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:a200::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:a240::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:a900::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:a940::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:ab00::/42 list=cn_ip_cidr} on-error={}
@@ -4679,6 +4691,7 @@
 :do {add address=2408:840d:ad00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:ad40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:af00::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:af40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:b600::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:b640::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:b800::/42 list=cn_ip_cidr} on-error={}
@@ -4686,6 +4699,7 @@
 :do {add address=2408:840d:ba00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:ba40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:bc00::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:bc40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:c300::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:c340::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:c500::/42 list=cn_ip_cidr} on-error={}
@@ -4693,6 +4707,7 @@
 :do {add address=2408:840d:c700::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:c740::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:c900::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:c940::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d000::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d040::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d200::/42 list=cn_ip_cidr} on-error={}
@@ -4700,6 +4715,7 @@
 :do {add address=2408:840d:d400::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d440::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:d600::/42 list=cn_ip_cidr} on-error={}
+:do {add address=2408:840d:d640::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:dd00::/42 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:dd40::/43 list=cn_ip_cidr} on-error={}
 :do {add address=2408:840d:de00::/42 list=cn_ip_cidr} on-error={}
@@ -4874,8 +4890,10 @@
 :do {add address=2408:8a00:d000::/37 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a00:e000::/35 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a01::/36 list=cn_ip_cidr} on-error={}
+:do {add address=2408:8a01:a0ff::/48 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a02:b110::/44 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a02:b120::/44 list=cn_ip_cidr} on-error={}
+:do {add address=2408:8a03:ef00::/40 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a04:8000::/36 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a04:e000::/40 list=cn_ip_cidr} on-error={}
 :do {add address=2408:8a05:6000::/35 list=cn_ip_cidr} on-error={}
@@ -5004,11 +5022,7 @@
 :do {add address=240a:a00e:100::/40 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a00f::/32 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a010::/28 list=cn_ip_cidr} on-error={}
-:do {add address=240a:a020::/30 list=cn_ip_cidr} on-error={}
-:do {add address=240a:a024::/31 list=cn_ip_cidr} on-error={}
-:do {add address=240a:a026::/32 list=cn_ip_cidr} on-error={}
-:do {add address=240a:a027:1::/48 list=cn_ip_cidr} on-error={}
-:do {add address=240a:a027:2::/47 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a020::/29 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a031::/32 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a032::/31 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a034::/30 list=cn_ip_cidr} on-error={}
@@ -5016,7 +5030,15 @@
 :do {add address=240a:a040::/26 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a080::/25 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a100::/24 list=cn_ip_cidr} on-error={}
-:do {add address=240a:a200::/23 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a200::/24 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a300::/26 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a340::/31 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a342::/32 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a344::/30 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a348::/29 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a350::/28 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a360::/27 list=cn_ip_cidr} on-error={}
+:do {add address=240a:a380::/25 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a400::/22 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a800::/31 list=cn_ip_cidr} on-error={}
 :do {add address=240a:a804::/31 list=cn_ip_cidr} on-error={}
